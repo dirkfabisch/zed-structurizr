@@ -1,0 +1,13 @@
+id = "structurizr"
+name = "Structurizr DSL"
+version = "0.1.0"
+schema_version = 1
+description = "Syntax highlighting, bracket matching, outline and auto-indentation for the Structurizr/C4 DSL."
+repository = "https://github.com/dirkfabisch/zed-structurizr"
+authors = ["Dirk Fabisch <d.fabisch@gmail.com>"]
+languages = ["languages/structurizr"]
+capabilities = []
+
+[grammars.structurizr]
+repository = "https://github.com/dirkfabisch/tree-sitter-structurizr"
+rev = "b33ef2c05d0d5859650cf7e01f7a700e02ed0250"
